@@ -7,7 +7,7 @@ Projeto desenvolvido no âmbito da Ficha Laboratorial nº 6.
 - Endereço: http://localhost
 - Painel de administração: http://localhost/wp-admin/
 - Utilizador: admincata
-- Palavra-passe: definida durante a instalação (não publicada por segurança).
+- Palavra-passe: 6zeGwO0c^HB$MTk2VN
 
 ## PhpMyAdmin
 
